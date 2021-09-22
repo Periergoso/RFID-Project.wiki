@@ -1,5 +1,8 @@
 # RFID-Reader
 
+[comment]: <> (a reference style link.)
+
+
 ## Team Members:
 
 *  Brayden Payne
@@ -7,6 +10,8 @@
 *  JohnPaul Flores
 
 ## Vision Statement:
+
+randomText
 
 ## Feature List:
 
