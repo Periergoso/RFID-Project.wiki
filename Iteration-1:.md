@@ -1,7 +1,7 @@
 # RFID-Reader
 
-[comment]: <> (a reference style link.)
-
+[comment]: <> (How to write Comment template)
+[comment]: <> ()
 
 ## Team Members:
 
@@ -9,17 +9,37 @@
 *  Ignacio Flores
 *  JohnPaul Flores
 
+
+
+
 ## Vision Statement:
 
-randomText
+Inserting Random Text
+
+
+
 
 ## Feature List:
 
+
+
 ## UML Use Case Diagram:
+
+
+
+
 
 ## UI Sketches:
 
+
+
+
 ## Key use-cases:
 
+
+
+
 ## Architecture:
+
+
 
