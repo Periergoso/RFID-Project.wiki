@@ -43,7 +43,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 ## Key use-cases:
-
+[Key Use Diagram](https://drive.google.com/file/d/1fxCN2mkZpVNQxEpD10d4qBxaEkH8ueb3/view?usp=sharing)
 
 
 
