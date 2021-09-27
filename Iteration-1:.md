@@ -49,6 +49,5 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 ## Architecture:
 
-[comment]: <> (There are three main parts of the software. One is the ability to look at GUI and see if a student is present and (if faculty) edit and view infomation about the student such as covid contact. 
-) 
+[comment]: <> (There are three main parts of the software. One is the ability to look at GUI and see if a student is present and (if faculty) edit and view infomation about the student such as covid contact.) 
 
