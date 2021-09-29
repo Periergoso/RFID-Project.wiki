@@ -56,6 +56,16 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 ## Architecture:
 
+#### Sofeware:
+Main software tools of our program includes Python for it's easy to write language. SQLite to maintain all our records and information we might need for students. Tkinter is going to be our method of displaying and creating a GUI for both the students and the other conditions/modifiers students might have. 
+
+#### Hardware
+Additionally, our project includes a hardware requirement and design as it requires the use of a RFID reader which is going to read the card the students or faculty have. As well, to allow portability and ease to reproduce over multiple classrooms. The program will be able to put on a raspberry pi as our program shouldn't require heavy processing power and allows the attachment of a RFID reader.
+
+
+
+
+
 
 [comment]: <> (There are three main parts of the software One is the ability to look at GUI and see if a student is present and if faculty edit and view infomation about the student such as covid contac) 
 
