@@ -25,14 +25,20 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 ## Feature List:
 
-* Classroom Covid-19 contact tracing. 
-* Easy access and editing for professors/faculty of students
-* Creating a database that allows easy storage of additional students or classrooms
-* Ease of access to the system with little to no effort from the student with RFID Tags/Cards
+* Allows students to easily check-in for a class or room with an RFID card
+* Shows a student they have successfully check-in a class or if they need to view the professor
+* Allows a Faculty/Admin to access students attendance records
+* Easily allow faculty/Admin to edit and adjust people conditions via the GUI
+* Able to add/remove students from the class roster if necessary. 
+* Easily recognizable if a student was located near a covid patient
 
 
 ## UML Use Case Diagram:
+
+![RFID UML Drawing](https://github.com/IgnacioFlores1500/RFID-Project/blob/a680d53c48963758ccb75ccddf93cbc50e7fb70a/Wiki1/RFID%20Scanner%20UML.drawio.png)
+
 [RFID Function Diagram](https://drive.google.com/file/d/1M57q5BjpjWJ0GW1lnSpa3Jk4azFgopIY/view?usp=sharing)
+
 
 
 
@@ -43,11 +49,13 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 ## Key use-cases:
+
+![Key-Uses](https://github.com/IgnacioFlores1500/RFID-Project/blob/a680d53c48963758ccb75ccddf93cbc50e7fb70a/Wiki1/Key%20Use%20Diagram.jpg)
+
 [Key Use Diagram](https://drive.google.com/file/d/1fxCN2mkZpVNQxEpD10d4qBxaEkH8ueb3/view?usp=sharing)
-
-
 
 ## Architecture:
 
-[comment]: <> (There are three main parts of the software. One is the ability to look at GUI and see if a student is present and (if faculty) edit and view infomation about the student such as covid contact.) 
+
+[comment]: <> (There are three main parts of the software One is the ability to look at GUI and see if a student is present and if faculty edit and view infomation about the student such as covid contac) 
 
