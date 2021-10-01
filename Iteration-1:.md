@@ -44,7 +44,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 ## UI Sketches:
-![](https://github.com/IgnacioFlores1500/RFID-Project/blob/50417d7b66be479f4d30132581f6f5945759be46/Wiki1/classroomViewForGUI.png)
+![GUI Sketch](https://github.com/IgnacioFlores1500/RFID-Project/blob/dee7adcbab5b6a1a32190d522641d0ad4f925dbf/Wiki1/classroomViewForGUI.png)
 
 
 
