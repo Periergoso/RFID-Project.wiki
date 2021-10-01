@@ -3,11 +3,9 @@
 [comment]: <> (How to write Comment template)
 [comment]: <> ()
 
-DELETE LATER:
-Stuff to add before the deadline 9-27-2021
-https://github.com/edogdu/software-engineering-course/wiki/Iteration-1:-Requirements
 
-## Team Members:
+
+## Team Members - FFP:
 
 *  Brayden Payne
 *  Ignacio Flores
@@ -59,7 +57,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 #### Software:
 Main software tools of our program includes Python for it's easy to write language. SQLite to maintain all our records and information we might need for students. Tkinter is going to be our method of displaying and creating a GUI for both the students and the other conditions/modifiers students might have. 
 
-#### Hardware
+#### Hardware:
 Additionally, our project includes a hardware requirement and design as it requires the use of a RFID reader which is going to read the card the students or faculty have. As well, to allow portability and ease to reproduce over multiple classrooms. The program will be able to put on a raspberry pi as our program shouldn't require heavy processing power and allows the attachment of a RFID reader.
 
 
