@@ -56,7 +56,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 ## Architecture:
 
-#### Sofeware:
+#### Software:
 Main software tools of our program includes Python for it's easy to write language. SQLite to maintain all our records and information we might need for students. Tkinter is going to be our method of displaying and creating a GUI for both the students and the other conditions/modifiers students might have. 
 
 #### Hardware
