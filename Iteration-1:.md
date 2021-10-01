@@ -5,7 +5,8 @@
 
 
 
-## Team Members - FFP:
+## Team Members:
+###  Team Name: FFP
 
 *  Brayden Payne
 *  Ignacio Flores
