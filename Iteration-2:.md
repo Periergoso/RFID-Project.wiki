@@ -1,1 +1,59 @@
-it2
+# RFID-Reader-Contact-Tracing
+
+[comment]: <> (How to write Comment template)
+[comment]: <> (NOTE: I did just copy an paste our wiki page. We need to edit and revise for this iteration - Iggy)
+
+
+
+## Team Members:
+###  Team Name: FFP
+
+*  Brayden Payne
+*  Ignacio Flores
+*  JohnPaul Flores
+
+
+
+
+## Vision Statement:
+
+We want to develop a system that allows to contact trace and keep track of cases of covid in classrooms via RFID cards/tags that students use. This method of tracking allows contact tracing of students who come down with covid and allows easy access for professors or faculty to view such data that might involve covid cases. Additionally, this software should be portable and allows expansion via having the software be able to use with a raspberry Pi and an RFID reader connected to it. 
+
+
+
+
+## Feature List:
+
+* Allows students to easily check-in for a class or room with an RFID card
+* Shows a student they have successfully check-in a class or if they need to view the professor
+* Allows a Faculty/Admin to access students attendance records
+* Easily allow faculty/Admin to edit and adjust people conditions via the GUI
+* Able to add/remove students from the class roster if necessary. 
+* Easily recognizable if a student was located near a covid patient
+
+
+## UML Use Case Diagram:
+
+
+
+
+
+
+## UI Sketches:
+
+
+## Key use-cases:
+
+
+## Architecture:
+
+
+#### Hardware:
+Additionally, our project includes a hardware requirement and design as it requires the use of a RFID reader which is going to read the card the students or faculty have. As well, to allow portability and ease to reproduce over multiple classrooms. The program will be able to put on a raspberry pi as our program shouldn't require heavy processing power and allows the attachment of a RFID reader.
+
+## UML Class Diagrams:
+
+
+
+
+[comment]: <> (There are three main parts of the software One is the ability to look at GUI and see if a student is present and if faculty edit and view infomation about the student such as covid contac) 
