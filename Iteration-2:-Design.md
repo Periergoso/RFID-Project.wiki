@@ -58,8 +58,7 @@ The prgramming languages we will be using are
 Additionally, our project includes a hardware requirement and design as it requires the use of a RFID reader which is going to read the card the students or faculty have. As well, to allow portability and ease to reproduce over multiple classrooms. The program will be able to put on a raspberry pi as our program shouldn't require heavy processing power and allows the attachment of a RFID reader.
 
 ## UML Class Diagrams:
-
-
+![Class Diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/1ecfaa3646510568a508c5b4a393dccf9f9d5245/wiki2/Untitled%20Diagram.drawio.png)
 
 
 [comment]: <> (There are three main parts of the software One is the ability to look at GUI and see if a student is present and if faculty edit and view infomation about the student such as covid contac) 
