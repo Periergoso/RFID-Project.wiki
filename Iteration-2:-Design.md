@@ -46,7 +46,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 ## Architecture:
-The prgramming languages we will be using are 
+The programming languages we will be using are 
 -Python
 -TKinter
 -NoSQL
