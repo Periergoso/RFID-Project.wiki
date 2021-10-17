@@ -43,7 +43,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 ## Key use-cases:
-
+![Key use case diagram based off of iteration2 of Rapid Contact tracer in dogdu examples](https://github.com/IgnacioFlores1500/RFID-Project/blob/3561dc25c0604581708754338bd4ba34c801b8c1/wiki2/Key%20use%20cases.drawio.png)
 
 ## Architecture:
 The programming languages we will be using are 
