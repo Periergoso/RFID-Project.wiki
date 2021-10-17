@@ -33,7 +33,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 ## UML Use Case Diagram:
-
+![Use case diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/3561dc25c0604581708754338bd4ba34c801b8c1/Wiki1/RFID%20Scanner%20UML.drawio.png)
 
 
 
