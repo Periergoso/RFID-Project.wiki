@@ -3,7 +3,7 @@
 ## Iterations:
 
 * [Iteration 1 - Requirements](https://github.com/IgnacioFlores1500/RFID-Project/wiki/Iteration-1:)
-* [Iteration 2 - Design](https://github.com/IgnacioFlores1500/RFID-Project/wiki/Iteration-2:)
+* [Iteration 2 - Design](https://github.com/IgnacioFlores1500/RFID-Project/wiki/Iteration-2:-Design)
 * [Iteration 3 - RAD and First Implementation](https://github.com/IgnacioFlores1500/RFID-Project/wiki/Iteration-3:-RAD-and-First-Implementation)
 * [Iteration 4 - Design Document]()
 
