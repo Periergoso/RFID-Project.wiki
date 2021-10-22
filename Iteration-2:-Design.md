@@ -39,7 +39,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 
-## UI Sketches:
+
 
 
 ## Key use-cases:
