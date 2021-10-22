@@ -60,4 +60,6 @@ Additionally, our project includes a hardware requirement and design as it requi
 ## UML Class Diagrams:
 ![Class Diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/12e07567267caae887ab6f89c504fe76f1772ffa/wiki2/RFID%20Class%20Diagram.jpg)
 
+
+## Initial code:
 [comment]: <> (There are three main parts of the software One is the ability to look at GUI and see if a student is present and if faculty edit and view infomation about the student such as covid contac) 
