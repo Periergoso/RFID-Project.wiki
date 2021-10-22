@@ -29,7 +29,7 @@ We want to develop a system that allows to contact trace and keep track of cases
 * Allows a Faculty/Admin to access students attendance records
 * Easily allow faculty/Admin to edit and adjust people conditions via the GUI
 * Able to add/remove students from the class roster if necessary. 
-* Easily recognizable if a student was located near a covid patient
+* Easily recognizable if a student was located near a COVID patient
 
 
 ## UML Use Case Diagram:
@@ -46,11 +46,9 @@ We want to develop a system that allows to contact trace and keep track of cases
 ![Key use case diagram based off of iteration2 of Rapid Contact tracer in dogdu examples](https://github.com/IgnacioFlores1500/RFID-Project/blob/3561dc25c0604581708754338bd4ba34c801b8c1/wiki2/Key%20use%20cases.drawio.png)
 
 ## Architecture:
-The programming languages we will be using are 
--Python
--TKinter
--NoSQL
--SQL Alchemy
+Our Main Stack includes:Python, SQLite, TKinter.
+
+For our main programming language of choice, we choose Python. This allows flexibility and ease of access for any road blocks. Additionally, we are using the SQLite library built in Python for our database needs. This includes storing student data, COVID information, and other information necessary. Lastly, for our method of displaying data and any necessary information we are using another Python library called TKinter which is a GUI library that allows to easily display any information for the Users.
 
 
 
@@ -62,4 +60,8 @@ Additionally, our project includes a hardware requirement and design as it requi
 
 
 ## Initial code:
+
+
+
+
 [comment]: <> (There are three main parts of the software One is the ability to look at GUI and see if a student is present and if faculty edit and view infomation about the student such as covid contac) 
