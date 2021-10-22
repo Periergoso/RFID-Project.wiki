@@ -48,12 +48,14 @@ We want to develop a system that allows to contact trace and keep track of cases
 ## Architecture:
 Our Main Stack includes:Python, SQLite, TKinter.
 
+## Software:
 For our main programming language of choice, we choose Python. This allows flexibility and ease of access for any road blocks. Additionally, we are using the SQLite library built in Python for our database needs. This includes storing student data, COVID information, and other information necessary. Lastly, for our method of displaying data and any necessary information we are using another Python library called TKinter which is a GUI library that allows to easily display any information for the Users.
-
-
 
 #### Hardware:
 Additionally, our project includes a hardware requirement and design as it requires the use of a RFID reader which is going to read the card the students or faculty have. As well, to allow portability and ease to reproduce over multiple classrooms. The program will be able to put on a raspberry pi as our program shouldn't require heavy processing power and allows the attachment of a RFID reader.
+
+![Architecture](https://github.com/IgnacioFlores1500/RFID-Project/blob/154e86a40c00eece131ecb2c662c26104ea84a35/wiki2/Architecture.drawio)
+
 
 ## UML Class Diagrams:
 ![Class Diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/12e07567267caae887ab6f89c504fe76f1772ffa/wiki2/RFID%20Class%20Diagram.jpg)
