@@ -54,7 +54,7 @@ For our main programming language of choice, we choose Python. This allows flexi
 #### Hardware:
 Additionally, our project includes a hardware requirement and design as it requires the use of a RFID reader which is going to read the card the students or faculty have. As well, to allow portability and ease to reproduce over multiple classrooms. The program will be able to put on a raspberry pi as our program shouldn't require heavy processing power and allows the attachment of a RFID reader.
 
-![Architecture](https://github.com/IgnacioFlores1500/RFID-Project/blob/154e86a40c00eece131ecb2c662c26104ea84a35/wiki2/Architecture.drawio)
+![Architecture](https://github.com/IgnacioFlores1500/RFID-Project/blob/ab1775d578557d7015b9804be14b0bcc347c76e9/wiki2/Architecture.drawio.png)
 
 
 ## UML Class Diagrams:
