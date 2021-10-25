@@ -60,7 +60,8 @@ Additionally, our project includes a hardware requirement and design as it requi
 ## UML Class Diagrams:
 ![Class Diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/12e07567267caae887ab6f89c504fe76f1772ffa/wiki2/RFID%20Class%20Diagram.jpg)
 
-
+## UML Data Base Diagram:
+![DATABASE](https://github.com/IgnacioFlores1500/RFID-Project/blob/9f58c3a2707f5ff8779c5f87d94527f4fb3db158/wiki2/DataBase1.0.drawio.png)
 ## Initial code:
 
 
