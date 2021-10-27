@@ -6,7 +6,7 @@
 
 
 ## Team Members:
-###  Team Name: FFP
+###  Team Name: FFP (Acronym for members last names [Flores, Flores, Payne])
 
 *  Brayden Payne
 *  Ignacio Flores
@@ -43,7 +43,9 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 
 ## Key use-cases:
-![Key use case diagram based off of iteration2 of Rapid Contact tracer in dogdu examples](https://github.com/IgnacioFlores1500/RFID-Project/blob/3561dc25c0604581708754338bd4ba34c801b8c1/wiki2/Key%20use%20cases.drawio.png)
+![Change Classroom Status Sequence UML](https://github.com/IgnacioFlores1500/RFID-Project/blob/cba0f2a44e167d524c0e410324bf1b0181732f4a/wiki2/RFID%20Change%20Classroom%20Sequence%20UML.drawio.png)
+
+![View Classroom Sequence UML](https://github.com/IgnacioFlores1500/RFID-Project/blob/d13ea5e6f5491605f5e0ef7ef530427b9423e46d/wiki2/RFID%20view%20classroom%20sequence%20UML.drawio%20(1).png)
 
 ## Architecture:
 Our Main Stack includes:Python, SQLite, TKinter.
