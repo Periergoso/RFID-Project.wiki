@@ -71,11 +71,14 @@ Additionally, our project includes a hardware requirement and design as it requi
 ## Initial code:
 
 Initial code is mainly the database code and testing with SQLITE.
+There is also initial GUI code for the application, but is only a start.
 
-![Prototype Database Code](https://github.com/IgnacioFlores1500/RFID-Project/blob/main/SQLite/testSQLIte.py)
+* [Prototype Database Code](https://github.com/IgnacioFlores1500/RFID-Project/blob/main/SQLite/testSQLIte.py)
+
  If you click the link above, the code is a first test and experimenting with sqlite database. This includes setting up the initial table and creating functions that allows the programmer to obtain data from the table.
 
-![Initial GUI Code](https://github.com/IgnacioFlores1500/RFID-Project/blob/9bb481910c436b4088236f8eb90e12c902bed252/RFID-UI/scannerUI.py)
- the 
+* [Initial GUI Code](https://github.com/IgnacioFlores1500/RFID-Project/blob/main/RFID-UI/scannerUI.py)
+
+ Starting code creates application that contains a username and password section for the user to input data.
 
 [comment]: <> (There are three main parts of the software One is the ability to look at GUI and see if a student is present and if faculty edit and view infomation about the student such as covid contac) 
