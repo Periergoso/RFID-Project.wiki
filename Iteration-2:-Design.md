@@ -24,12 +24,12 @@ We want to develop a system that allows to contact trace and keep track of cases
 
 ## Feature List:
 
-* Allows students to easily check-in for a class or room with an RFID card
-* Shows a student they have successfully check-in a class or if they need to view the professor
-* Allows a Faculty/Admin to access students attendance records
-* Easily allow faculty/Admin to edit and adjust people conditions via the GUI
-* Able to add/remove students from the class roster if necessary. 
-* Easily recognizable if a student was located near a COVID patient
+* (Student) Allows students to easily check-in for a class or room with an RFID card
+* (Student) Shows a student they have successfully check-in a class or if they need to view the professor
+* (Professor) Allows a professor to access students attendance records
+* (Professor) Easily allow Professor to edit and adjust people conditions via the GUI
+* (Professor) Able to add/remove students from the class roster if necessary. 
+* (Student) Easily recognizable if a student was located near a COVID patient
 
 
 ## UML Use Case Diagram:
