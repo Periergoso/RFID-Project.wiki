@@ -52,7 +52,7 @@ Sequence UML for viewing the Classroom Status:
 ![View Classroom Sequence UML](https://github.com/IgnacioFlores1500/RFID-Project/blob/d13ea5e6f5491605f5e0ef7ef530427b9423e46d/wiki2/RFID%20view%20classroom%20sequence%20UML.drawio%20(1).png)
 
 ## Architecture:
-Our Main Stack includes:Python, SQLite, TKinter.
+Our Main Stack includes:Python, SQLite, TKinter, Raspberry OS.
 
 ## Software:
 For our main programming language of choice, we choose Python. This allows flexibility and ease of access for any road blocks. Additionally, we are using the SQLite library built in Python for our database needs. This includes storing student data, COVID information, and other information necessary. Lastly, for our method of displaying data and any necessary information we are using another Python library called TKinter which is a GUI library that allows to easily display any information for the Users.
