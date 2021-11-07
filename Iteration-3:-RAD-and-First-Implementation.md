@@ -49,7 +49,9 @@ The main goal for the project is have a tool for professors to use to visually s
 ### System Models
    #### a. Scenarios
    #### b. Use case model
+   ![Use case diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/b7b9b77d8e80ae1bb6bd4c671524332253e84f17/Wiki3/Iteration%203%20Use%20Case.drawio.png)
    #### c. Object model
+![Object Model](https://github.com/IgnacioFlores1500/RFID-Project/blob/436818b55eb51766d720dd9fb2fb8d322c47d254/Wiki3/Iteration%203%20object%20model.drawio.png)
    #### d. Dynamic model
    #### e. User interface—navigational paths and screen mock-ups
 
