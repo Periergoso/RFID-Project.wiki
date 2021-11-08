@@ -14,7 +14,24 @@ While the purpose of the system is for ASU classrooms and their layout. It is po
 The main goal for the project is have a tool for professors to use to visually see their student's COVID status. If the tool is too complicated for professors to use, too much of a hassle to use, or is slow and unoptimized. The program needs revising and editing to fit those requirements. 
 
 ### Definitions, acronyms, and abbreviations:
+
+ASU = Angelo State University 
+
+COVID = A short name for the virus SARS-CoV-2
+
+RFID - [Radio Frequency Identification](https://www.fda.gov/radiation-emitting-products/electromagnetic-compatibility-emc/radio-frequency-identification-rfid)
+
+More info about COVID [here](https://www.cdc.gov/coronavirus/2019-ncov/your-health/about-covid-19/basics-covid-19.html)
 ### References:
+
+[SQLITE Documation](https://www.sqlite.org/docs.html)
+
+[SQLITE W/Python](https://docs.python.org/3/library/sqlite3.html)
+
+[Python Tkinter](https://docs.python.org/3/library/tk.html)
+
+[Potential RFID-Libary](https://github.com/pimylifeup/MFRC522-python)
+
 ### Overview:
 
 ***
@@ -22,9 +39,36 @@ The main goal for the project is have a tool for professors to use to visually s
 
 
 ## Current System:
+
+Currently, the system is local application that allows professors to login and create a classroom. Currently, we need to connect the actual SQLite database and developed the UI to be more user friendly. However, the programs is quick and responsive. 
+
+
 ***
 ## Proposed System:
+
+### Overview: 
+
+Our application/system/project is about creating a device that allows students and professors to check-in or log in via a RFID card. This allows an almost touch-less method of checking in and convenience to both login and check-in to the classroom. The system will then output to a screen and display a message saying either the student has checked in, or has to contact the professor about being potentially exposed to COVID. There is no other student interaction other then scanning their RFID card and viewing the screen. As for the professor, the professor will get additionally abilities to create classrooms, edit classrooms, view their students information regarding their COVID risk, and even edit their students information. We are currently discussing about even accessing the application online. However, the design is to create simple and low-cost option for professors for each classroom.
+
 ### Functional requirements:
+
+   For Students:
+
+   * Have each student have personal card.
+   * Have their RFID be the method of checking-in into a classroom.
+   * Have a output that displays their check-in or their warning.
+
+   For Professor:
+
+   * Each professor should have a card.
+   * Their card allows them to have admin privileges 
+   * Admin privileges include:
+      > Edit Classrooms
+      > Create Classrooms
+      > Edit/Add Students
+      > View COVID Status and Condition for Students
+   
+
 ### Non functional requirements:
 
    #### a. Usability
@@ -33,7 +77,7 @@ The main goal for the project is have a tool for professors to use to visually s
 
    #### c. Performance
 
-   #### d. Supportability
+   #### d. Support ability
 
    #### e. Implementation
 
