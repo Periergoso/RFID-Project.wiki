@@ -93,10 +93,11 @@ Our application/system/project is about creating a device that allows students a
 ### System Models
    #### a. Scenarios
    #### b. Use case model
-   ![Use case diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/b7b9b77d8e80ae1bb6bd4c671524332253e84f17/Wiki3/Iteration%203%20Use%20Case.drawio.png)
+![Use case diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/b7b9b77d8e80ae1bb6bd4c671524332253e84f17/Wiki3/Iteration%203%20Use%20Case.drawio.png)
    #### c. Object model
 ![Object Model](https://github.com/IgnacioFlores1500/RFID-Project/blob/436818b55eb51766d720dd9fb2fb8d322c47d254/Wiki3/Iteration%203%20object%20model.drawio.png)
    #### d. Dynamic model
+![Dynamic Model](https://github.com/IgnacioFlores1500/RFID-Project/blob/e11e9d1ef973afebf1bde09f9a789111912af343/Wiki3/Iteration%203%20Dynamic%20Model.drawio%20(1).png)
    #### e. User interface—navigational paths and screen mock-ups
 ![UI Sketch](https://github.com/IgnacioFlores1500/RFID-Project/blob/47ca412c370eb41c2d0b5702e89e8c11172450b2/Wiki3/Iteration3_UISketcch.png)
 
