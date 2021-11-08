@@ -110,7 +110,7 @@ While the program may be able to run on both Windows and Mac machine. The purpos
 ![Object Model](https://github.com/IgnacioFlores1500/RFID-Project/blob/436818b55eb51766d720dd9fb2fb8d322c47d254/Wiki3/Iteration%203%20object%20model.drawio.png)
   
    #### c. Updated Database Design
-![Database] (https://github.com/IgnacioFlores1500/RFID-Project/blob/a6bdf08f582ad6a42809860810200d998cc107d4/Wiki3/Updated%20Database%20Design.jpg)
+![Database](https://github.com/IgnacioFlores1500/RFID-Project/blob/a6bdf08f582ad6a42809860810200d998cc107d4/Wiki3/Updated%20Database%20Design.jpg)
 
    #### d. User interface—navigational paths and screen mock-ups
 ![UI Sketch](https://github.com/IgnacioFlores1500/RFID-Project/blob/47ca412c370eb41c2d0b5702e89e8c11172450b2/Wiki3/Iteration3_UISketcch.png)
