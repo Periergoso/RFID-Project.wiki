@@ -1,5 +1,11 @@
 # Main/Home Page
 
+## Project Members:
+
+   [Ignacio Flores](https://github.com/IgnacioFlores1500) - Backend Focus
+
+   [JohnPaul Flores](https://github.com/Fjohnpaul) - Frontend Focus
+
 ## Iterations:
 
 * [Iteration 1 - Requirements](https://github.com/IgnacioFlores1500/RFID-Project/wiki/Iteration-1:)
