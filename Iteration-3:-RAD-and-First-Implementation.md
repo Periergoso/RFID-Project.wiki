@@ -11,7 +11,7 @@ While the purpose of the system is for ASU classrooms and their layout. It is po
 
 ### Objectives and success criteria of the project:
 
-The main goal for the project is have a tool for professors to use to visually see their student's COVID status. If the tool is too complicated for professors to use, too much of a hassle to use, or is slow and unoptimized. The program needs revising and editing to fit those requirements. 
+The main goal for the project is have a tool for professors to use to visually see their student's COVID status. If the tool is too complicated for professors to use, too much of a hassle to use, or is slow and optimized. The program needs revising and editing to fit those requirements. 
 
 ### Definitions, acronyms, and abbreviations:
 
