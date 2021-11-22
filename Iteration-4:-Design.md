@@ -58,6 +58,12 @@ Our application/system/project is about creating a device that allows students a
 
 ### Persistent data management:
 
+Using SQLITE as our Database for the project.
+
+This is nearly a fully finalized database Entity Relationship diagram.
+
+![database](https://github.com/IgnacioFlores1500/RFID-Project/blob/70b269b476ce685c7d01606b9a7ca7460c97fb83/Wiki%204/Good%20Final%20Draft.jpg)
+
 ### Access control and security:
 
 ### Global software control:
