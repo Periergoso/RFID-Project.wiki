@@ -71,10 +71,15 @@ This is nearly a fully finalized database Entity Relationship diagram.
 
 ### Global software control:
 
+
 ### Boundary conditions:
 
 
 ## Subsystem services:
+![Sub System Diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/ad961b77273613628376515c407fc2d3829dc8d9/Wiki%204/Class%20Diagram.drawio.png)
+
+## Appendix. Project Plan:
+![Project Plan](https://github.com/IgnacioFlores1500/RFID-Project/blob/e0223f6530b99f0319ae335d70e6aa70aad49b13/Wiki%204/TimeLine.drawio.png)
 
 ### Reference of SDD:
 
