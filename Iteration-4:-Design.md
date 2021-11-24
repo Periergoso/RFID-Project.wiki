@@ -79,6 +79,8 @@ This is nearly a fully finalized database Entity Relationship diagram.
 ## Subsystem services:
 ![Sub System Diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/ad961b77273613628376515c407fc2d3829dc8d9/Wiki%204/Class%20Diagram.drawio.png)
 
+![Another subSystem pic](https://github.com/IgnacioFlores1500/RFID-Project/blob/a572dbdd7b794c4fd0e448c95d64609021f4b86a/Wiki%204/subSystem%20Serivce%20diamgram.drawio.png)
+
 ## Appendix. Project Plan:
 ![Project Plan](https://github.com/IgnacioFlores1500/RFID-Project/blob/e0223f6530b99f0319ae335d70e6aa70aad49b13/Wiki%204/TimeLine.drawio.png)
 
