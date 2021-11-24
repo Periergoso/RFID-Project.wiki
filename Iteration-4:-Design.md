@@ -51,7 +51,7 @@ The system is a local system composed of the subsystems: A user Interface, An MR
 
 ### Overview: 
 
-Our application/system/project is about creating a device that allows students and professors to check-in or log in via a RFID card. This allows an almost touch-less method of checking in and convenience to both login and check-in to the classroom. The system will then output to a screen and display a message saying either the student has checked in, or has to contact the professor about being potentially exposed to COVID. There is no other student interaction other then scanning their RFID card and viewing the screen. As for the professor, the professor will get additionally abilities to create classrooms, edit classrooms, view their students information regarding their COVID risk, and even edit their students information. We are currently discussing about even accessing the application online. However, the design is to create simple and low-cost option for professors for each classroom.
+Our application/system/project is about creating a device that allows students and professors to check-in or log in via an RFID card. This allows an almost touch-less method of checking in and convenience to both login and check-in to the classroom. The system will then output to a screen and display a message saying either the student has checked in, or has to contact the professor about being potentially exposed to COVID. There is no other student interaction other than scanning their RFID card and viewing the screen. As for the professor, the professor will get additional abilities to create classrooms, edit classrooms, view their students' information regarding their COVID risk, and even edit their students' information. We are currently discussing about even accessing the application online. However, the design is to create a simple and low-cost option for professors for each classroom.
 
 ### Subsystem decomposition:
 ![Subsystem Decomposition ](https://github.com/IgnacioFlores1500/RFID-Project/blob/931f2268d6b27a310642407f9edf8f7f0d3f6789/Wiki%204/Subsystem%20Decompisition.drawio.png)
@@ -63,7 +63,7 @@ Our application/system/project is about creating a device that allows students a
 
 Using SQLITE as our Database for the project.
 
-This is nearly a fully finalized database Entity Relationship diagram.
+This is nearly a fully finalized database Entity-Relationship diagram.
 
 ![database](https://github.com/IgnacioFlores1500/RFID-Project/blob/70b269b476ce685c7d01606b9a7ca7460c97fb83/Wiki%204/Good%20Final%20Draft.jpg)
 
@@ -72,9 +72,16 @@ This is nearly a fully finalized database Entity Relationship diagram.
 
 ### Global software control:
 
+There is no global control. Our system doesn't even implement any sort of internet capabilities either. While the ability to have a database online is possible. For release,  we are looking for a local approach as it creates simplicity and allows high-level security as no person can't be allowed to edit the data without being a professor or being able to sneakily edit the program physically. 
 
 ### Boundary conditions:
 
+During a school weekday, the program will constantly run and wait for user input. As it's waiting it will associate the closest course time as its main active course. This method allows the program to automatically check for the next class, however, it also might cause some errors with certain users logging in to the wrong class.
+
+After scanning the card one of two processes will happen: 
+1. The user is a student and the screen will display their check-in process. However, if their info gets updated with covid, it might give them a different message upon checking-in.
+
+2. The professor will have more options as they will get an interactable screen with options to both edit and create classrooms, students, and other users. It will also allow reading data from past class days.
 
 ## Subsystem services:
 ![Sub System Diagram](https://github.com/IgnacioFlores1500/RFID-Project/blob/ad961b77273613628376515c407fc2d3829dc8d9/Wiki%204/Class%20Diagram.drawio.png)
@@ -83,6 +90,21 @@ This is nearly a fully finalized database Entity Relationship diagram.
 
 ## Appendix. Project Plan:
 ![Project Plan](https://github.com/IgnacioFlores1500/RFID-Project/blob/e0223f6530b99f0319ae335d70e6aa70aad49b13/Wiki%204/TimeLine.drawio.png)
+
+## Glossary:
+
+ASU = Angelo State University 
+
+COVID = A short name for the virus SARS-CoV-2
+
+RFID = Radio Frequency Identification
+
+SQLITE = A built-in python relational database for the project
+
+MRC5222 RFID = A reader that can be easily purchased and wired to raspberry pi for RFID related projects
+
+Raspberry pi = A small computer that allows running small, low process programs in a small device.
+
 
 ### Reference of SDD:
 
