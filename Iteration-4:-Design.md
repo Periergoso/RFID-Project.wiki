@@ -38,11 +38,12 @@ More info about COVID [here](https://www.cdc.gov/coronavirus/2019-ncov/your-heal
 [Potential RFID-Libary](https://github.com/pimylifeup/MFRC522-python)
 
 ### Overview:
+Many tracking systems exist using cards associated with ID's (ASU currently has a system implemented as such). However, because of recent events around the year of 2021, There has been a new need of tracking for COVID positive students. Currently, as students, we are able to complete wellness checks for the status of our health and if the screening determines we are COVID Positive, It must be done by hand to contact trace everyone we have come in contact with. Because of our system, we are the only ones who keep track of who has entered a classroom, where they have sat, and who they have sat next to (exposing them to the COVID Virus
 
 
 ## Current Software Architecture:
 
-Currently, the system is local application that allows professors to login and create a classroom. Currently, we need to connect the actual SQLite database and developed the UI to be more user friendly. However, the programs is quick and responsive.  *NEEDS TO BE EDITED*
+The system is a local system composed of the subsystems: A user Interface, An MRC5222 RFID module, and a local database using SQLite. The system allows any user to swipe an RFID Card with an ID that is connected to their data. If the User is a professor, or a system admin then more will be available to the User Interface. From there the User can see: Classrooms, Students, The health status of the classroom and its students/users, and editing priveleges of the classroom and any student of the classroom. Finally New Users will be able to be created if An admin is scanned.
 
 ## Proposed Software Architecture:
 
