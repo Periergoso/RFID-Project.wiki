@@ -53,8 +53,10 @@ Currently, the system is local application that allows professors to login and c
 Our application/system/project is about creating a device that allows students and professors to check-in or log in via a RFID card. This allows an almost touch-less method of checking in and convenience to both login and check-in to the classroom. The system will then output to a screen and display a message saying either the student has checked in, or has to contact the professor about being potentially exposed to COVID. There is no other student interaction other then scanning their RFID card and viewing the screen. As for the professor, the professor will get additionally abilities to create classrooms, edit classrooms, view their students information regarding their COVID risk, and even edit their students information. We are currently discussing about even accessing the application online. However, the design is to create simple and low-cost option for professors for each classroom.
 
 ### Subsystem decomposition:
+![Subsystem Decomposition ](https://github.com/IgnacioFlores1500/RFID-Project/blob/931f2268d6b27a310642407f9edf8f7f0d3f6789/Wiki%204/Subsystem%20Decompisition.drawio.png)
 
 ### Hardware/software mapping:
+![Hardware/software Mapping](https://github.com/IgnacioFlores1500/RFID-Project/blob/931f2268d6b27a310642407f9edf8f7f0d3f6789/Wiki%204/Hardware_software%20mapping.drawio.png)
 
 ### Persistent data management:
 
@@ -65,6 +67,7 @@ This is nearly a fully finalized database Entity Relationship diagram.
 ![database](https://github.com/IgnacioFlores1500/RFID-Project/blob/70b269b476ce685c7d01606b9a7ca7460c97fb83/Wiki%204/Good%20Final%20Draft.jpg)
 
 ### Access control and security:
+![Access control and security](https://github.com/IgnacioFlores1500/RFID-Project/blob/931f2268d6b27a310642407f9edf8f7f0d3f6789/Wiki%204/Access%20control%20and%20Security.drawio.png)
 
 ### Global software control:
 
