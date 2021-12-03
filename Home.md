@@ -1,10 +1,14 @@
 # Main/Home Page
 
+## Introduction:
+
+
+
 ## Project Members:
 
-   [Ignacio Flores](https://github.com/IgnacioFlores1500) - Backend Focus
+   [Ignacio Flores](https://github.com/IgnacioFlores1500) - Back end Focus
 
-   [JohnPaul Flores](https://github.com/Fjohnpaul) - Frontend Focus
+   [JohnPaul Flores](https://github.com/Fjohnpaul) - Front end Focus
 
 ## Iterations:
 
@@ -21,6 +25,7 @@
 
 ## Final Submission
 
+[Final Submission Page](https://github.com/IgnacioFlores1500/RFID-Project/wiki/Final-Delivery)
 
 
 ## Dogdu's Wiki Example
