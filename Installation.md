@@ -48,6 +48,8 @@ For more information. Click [Here](https://pimylifeup.com/raspberry-pi-rfid-rc52
 
 ## Software Steps:
 
+* OS tested is bullseye for raspberry OS
+
 1. First you are going to need **Enable SPI interface**. 
 
 * Do this by typing **sudo raspi-config** in the terminal.
