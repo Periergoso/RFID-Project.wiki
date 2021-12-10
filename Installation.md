@@ -1,5 +1,9 @@
 # RFID-Project:
 
+# Introduction:
+
+We want to develop a system that allows to contact trace and keep track of cases of COVID in classrooms via RFID cards/tags that students use. This method of tracking allows contact tracing of students who come down with COVIDand allows easy access for professors or faculty to view such data that might involve COVIDcases. Additionally, this software should be portable and allows expansion via having the software be able to use with a raspberry Pi and an RFID reader connected to it.
+
 # HardWare:
 
 ## RaspberryPi Components:
