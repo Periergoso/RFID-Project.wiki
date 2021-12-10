@@ -68,8 +68,13 @@ If the program doesn't run. One might have to edit the MainClient.py code and in
 
 Do this by running the MainClient.py with this code in the testCode() function:
 
-**inputFirstName = people("INSERTFIRSTNAME", "INSERTLASTNAME", "None", "RFID CODE OF YOUR CARD", numbersForASUID, "something@email.com", 111_111_111, "OnCampus"**
+**inputFirstName = people("INSERTFIRSTNAME", "INSERTLASTNAME", "None", RFID CODE OF YOUR CARD, numbersForASUID, "something@email.com", 111_111_111, "OnCampus"**
 
+**inputDataBase.inputBasicInfoPeople(inputFirstName)**
+
+You should get a Inputed messaged in the terminal if it worked
+
+Note: the RFID CODE is what gets checked for signin. Don't this up
 
 
 
