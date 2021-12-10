@@ -97,7 +97,7 @@ Do this by running the MainClient.py with this code in the testCode() function:
 
 You should get a Inputed messaged in the terminal if it worked
 
-Note: the RFID CODE is what gets checked for signin. Don't this up
+Note: the RFID Number is what gets checked for signing. Double check this
 
 
 
