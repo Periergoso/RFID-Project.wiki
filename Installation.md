@@ -2,7 +2,24 @@
 
 # Introduction:
 
-We want to develop a system that allows to contact trace and keep track of cases of COVID in classrooms via RFID cards/tags that students use. This method of tracking allows contact tracing of students who come down with COVIDand allows easy access for professors or faculty to view such data that might involve COVIDcases. Additionally, this software should be portable and allows expansion via having the software be able to use with a raspberry Pi and an RFID reader connected to it.
+We want to develop a system that allows to contact trace and keep track of cases of COVID in classrooms via RFID cards/tags that students use. This method of tracking allows contact tracing of students who come down with COVID and allows easy access for professors or faculty to view such data that might involve COVID cases. Additionally, this software should be portable and allows expansion via having the software be able to use with a raspberry Pi and an RFID reader connected to it.
+
+## Important Functions:
+
+In MainClient, you will examples of how to manually insert people and other information if the tables have errors.
+
+ * The inputDataBase.inputBasicInfoPeople(person.class) is the most important as it's what is required to signin. - Ignacio Wrote this
+ 
+ * Additionally, for more functions of how to input/delete/return/and Update the database manually. Look at the dataBaseCode.py file as it has multiple classes of functions of certain purposes. - Wrote by Ignacio 
+
+* GUICode.py will have most of the front-end and connecting pieces of the program. While some are wrote by Ignacio, most of the code is in charge of JohnPaul. 
+
+* Most Noteable is the create_class function as it creates the design for the classroom design.
+ 
+* As well as destroyAllPossibleAdminFields_Buttons() function which destroys all potential buttons. - Both functions are wrote initially by JohnPaul
+
+  
+
 
 # HardWare:
 
